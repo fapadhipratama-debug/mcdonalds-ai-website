@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c8102e">
+  <meta name="description" content="Demo website menu makanan cepat saji dengan chatbot interaktif.">
+  <title>McDonald's — Rasa Seru, Setiap Saat</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="McDonald's Demo, beranda">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-name">McDonald’s <small>DEMO WEBSITE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="primary-navigation">
+        <a href="#beranda">Beranda</a>
+        <a href="#menu">Menu</a>
+        <a href="#keunggulan">Kenapa kami</a>
+        <a class="nav-cta" href="#menu">Jelajahi menu <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> HALO, PECINTA MAKANAN ENAK!</span>
+          <h1>Rasa seru,<br><span>setiap saat.</span></h1>
+          <p>Temukan pilihan favoritmu dan bikin momen makan jadi lebih menyenangkan. Ada menu untuk setiap suasana!</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#menu">Lihat Menu <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#keunggulan">Kenali lebih dekat <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="hero-note"><span class="note-stars" aria-hidden="true">★★★★★</span> Pilih favoritmu, nikmati momennya</div>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi burger dan kentang goreng">
+          <div class="art-sun"></div>
+          <div class="art-label label-top">MAKAN ENAK<br>MOOD NAIK!</div>
+          <div class="hero-food">🍔</div>
+          <div class="hero-fries">🍟</div>
+          <div class="art-spark spark-one" aria-hidden="true">✦</div>
+          <div class="art-spark spark-two" aria-hidden="true">✳</div>
+          <div class="art-caption">GOOD FOOD<br><strong>GOOD MOOD</strong></div>
+          <div class="art-sticker">YUM!<span>☺</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>MENU PILIHAN, MOMEN TAK TERLUPAKAN</span>
+        <span class="scroll-cue">GULIR UNTUK MENJELAJAH <b aria-hidden="true">↓</b></span>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot"></span> PILIHAN BUAT KAMU</span>
+            <h2>Menu yang bikin<br><span>hari makin seru.</span></h2>
+          </div>
+          <p>Lagi pengin yang mana? Jelajahi pilihan demo kami dan temukan teman makan yang pas.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card product-card-featured">
+            <div class="product-art art-burger" aria-hidden="true"><span>🍔</span><i>FAVORIT</i></div>
+            <div class="product-info">
+              <div class="product-topline"><span>MENU 01</span><span class="product-stars">BURGER</span></div>
+              <h3>Burger Daging</h3>
+              <p>Pilihan burger klasik untuk menemani momen makanmu.</p>
+              <div class="product-bottom"><strong>Rp 35.000</strong><button class="product-ask" type="button" data-product="Burger Daging" aria-label="Tanya tentang Burger Daging">↗</button></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-art art-chicken" aria-hidden="true"><span>🍔</span><b>✦</b></div>
+            <div class="product-info">
+              <div class="product-topline"><span>MENU 02</span><span class="product-stars">BURGER</span></div>
+              <h3>Burger Ayam Crispy</h3>
+              <p>Ide seru buat kamu yang ingin pilihan burger ayam.</p>
+              <div class="product-bottom"><strong>Rp 32.000</strong><button class="product-ask" type="button" data-product="Burger Ayam Crispy" aria-label="Tanya tentang Burger Ayam Crispy">↗</button></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-art art-fries" aria-hidden="true"><span>🍟</span><b>YUM!</b></div>
+            <div class="product-info">
+              <div class="product-topline"><span>MENU 03</span><span class="product-stars">CAMILAN</span></div>
+              <h3>Kentang Goreng</h3>
+              <p>Teman santai yang pas untuk melengkapi pilihanmu.</p>
+              <div class="product-bottom"><strong>Rp 18.000</strong><button class="product-ask" type="button" data-product="Kentang Goreng" aria-label="Tanya tentang Kentang Goreng">↗</button></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-art art-nuggets" aria-hidden="true"><span>🍗</span><b>SNACK TIME</b></div>
+            <div class="product-info">
+              <div class="product-topline"><span>MENU 04</span><span class="product-stars">CAMILAN</span></div>
+              <h3>Nugget Ayam</h3>
+              <p>Camilan seru untuk dinikmati kapan saja.</p>
+              <div class="product-bottom"><strong>Rp 22.000</strong><button class="product-ask" type="button" data-product="Nugget Ayam" aria-label="Tanya tentang Nugget Ayam">↗</button></div>
+            </div>
+          </article>
+          <article class="product-card product-card-combo">
+            <div class="product-art art-combo" aria-hidden="true"><span>🍔🍟</span><b>COMBO TIME</b></div>
+            <div class="product-info">
+              <div class="product-topline"><span>MENU 05</span><span class="product-stars">PAKET</span></div>
+              <h3>Paket Hemat</h3>
+              <p>Pilihan paket demo buat kamu yang suka serba praktis.</p>
+              <div class="product-bottom"><strong>Rp 49.000</strong><button class="product-ask" type="button" data-product="Paket Hemat" aria-label="Tanya tentang Paket Hemat">↗</button></div>
+            </div>
+          </article>
+        </div>
+        <p class="demo-disclaimer"><span aria-hidden="true">ⓘ</span> Harga dan menu di halaman ini hanya untuk demonstrasi. Bukan harga resmi McDonald’s.</p>
+      </div>
+    </section>
+
+    <section class="why-section section-pad" id="keunggulan">
+      <div class="container why-layout">
+        <div class="why-visual">
+          <div class="why-circle"><span>🍟</span></div>
+          <div class="why-scribble" aria-hidden="true">SO<br>GOOD!</div>
+          <div class="why-tag">BUAT MOMEN<br><strong>JADI SPESIAL</strong></div>
+        </div>
+        <div class="why-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> PILIHAN KAMU, CARA KAMU</span>
+          <h2>Lebih dari sekadar<br><span>pilih menu.</span></h2>
+          <p>Setiap orang punya favoritnya sendiri. Temukan pilihan yang cocok dengan suasana hatimu hari ini.</p>
+          <div class="benefit-list">
+            <div class="benefit"><span class="benefit-icon">✦</span><div><h3>Banyak pilihan</h3><p>Jelajahi lima ide menu demo dalam satu tempat.</p></div></div>
+            <div class="benefit"><span class="benefit-icon">☺</span><div><h3>Pilih sesuai mood</h3><p>Dari burger hingga camilan, sesuaikan dengan seleramu.</p></div></div>
+            <div class="benefit"><span class="benefit-icon">↗</span><div><h3>Temukan favorit</h3><p>Chat dengan asisten demo untuk mendapat rekomendasi.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-inner">
+        <div><span class="eyebrow">WAKTUNYA PILIH FAVORITMU</span><h2>Laper? Yuk, cari<br>yang kamu suka.</h2></div>
+        <a class="button button-light" href="#menu">Jelajahi Menu <span aria-hidden="true">→</span></a>
+        <span class="cta-doodle" aria-hidden="true">✳</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#beranda" aria-label="McDonald's Demo, kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-name">McDonald’s <small>DEMO WEBSITE</small></span>
+      </a>
+      <p>Halaman demo interaktif bertema restoran cepat saji.<br>Bukan situs resmi McDonald’s.</p>
+      <a class="back-top" href="#beranda">Kembali ke atas ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> Demo Website</span><span>Harga dan menu hanya untuk demonstrasi, bukan harga resmi.</span></div>
+  </footer>
+
+  <aside class="chatbot" aria-label="Chatbot demo">
+    <section class="chat-panel" id="chat-panel" aria-label="Asisten menu demo" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-avatar" aria-hidden="true">M</div>
+        <div class="chat-title"><strong>Asisten Menu</strong><span><i></i> Demo siap membantu</span></div>
+        <button class="chat-close" type="button" aria-label="Tutup chatbot">×</button>
+      </div>
+      <div class="chat-disclaimer">Chatbot demo, bukan layanan resmi McDonald’s.</div>
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <div class="quick-questions" aria-label="Pertanyaan cepat">
+        <button type="button" data-question="Tampilkan menu">Lihat menu</button>
+        <button type="button" data-question="Rekomendasi menu">Rekomendasi</button>
+        <button type="button" data-question="Harga simulasi">Harga simulasi</button>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <label class="sr-only" for="chat-input">Tulis pertanyaan</label>
+        <input id="chat-input" name="message" type="text" placeholder="Tulis pertanyaanmu..." autocomplete="off" maxlength="500" required>
+        <button type="submit" aria-label="Kirim pesan">Kirim <span aria-hidden="true">↑</span></button>
+      </form>
+    </section>
+    <button class="chat-launcher" type="button" aria-label="Buka chatbot" aria-expanded="false" aria-controls="chat-panel">
+      <span class="launcher-icon" aria-hidden="true">☏</span><span class="launcher-label">Tanya kami</span>
+      <span class="launcher-close" aria-hidden="true">×</span>
+    </button>
+  </aside>
+</body>
+</html>
